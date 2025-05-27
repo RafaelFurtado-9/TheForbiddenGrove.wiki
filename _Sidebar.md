@@ -1,5 +1,17 @@
+Concept Art
+
 ![image](https://github.com/user-attachments/assets/e997a694-ac86-4d34-a171-df83547c5aba)
 
 
 ![image](https://github.com/user-attachments/assets/4e93d2c8-a35c-4425-9568-88c67ed42a79)
+
+
+Manipulated by the Mage since young, The Young King killed more than his humanity could handle.
+
+After Mistreatment since a young age, he slaughtered his family and got the throne just like the Mage wanted, putting a law over leaving the village or entering the grove that surrounded the Kingdom.
+
+Our Hero, goes agaisnt the Law and as a trespassor, goes into the grove and discovers ruins of a old civilization, the old religion of the Last King.
+
+
+
 
