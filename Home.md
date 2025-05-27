@@ -1,4 +1,4 @@
-Nobre Guerreiro desbrava o Bosque proibido e se depara nas catacumbas de uma religião antiga, criada para venerar um Deus antigo conhecido pelo seu titulo de Protetor.
+Nobre Guerreiro desbrava o Bosque proibído e se depara nas catacumbas de uma religião antiga, criada para venerar um Deus antigo conhecido pelo seu titulo de Protetor.
 
 O Guerreiro vai em uma aventura, encontrando uma vila remota que o da informações sobre algo escondido dentro da floresta, proibida de ser aventurada por forasteiros e moradores sem autorização.
 
