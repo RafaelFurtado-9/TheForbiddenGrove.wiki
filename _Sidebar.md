@@ -12,6 +12,8 @@ Concept Arts
 
 ![image](https://github.com/user-attachments/assets/4e93d2c8-a35c-4425-9568-88c67ed42a79)
 
+![image](https://github.com/user-attachments/assets/8f371aed-9aec-40e4-aed2-ccc6b15c02e3)
+
 
 Manipulated by the Mage since young, The Young King killed more than his humanity could handle.
 
