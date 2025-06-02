@@ -1,7 +1,9 @@
-Objetivo do Jogo the ForbiddenGroove é simples.
-Saia das catacumbas com vida, não é covardia admitir que você não está preparado para lidar com os desafios a frente.
-Porém, com o tempo você percebe que será obrigado a enfrentar desafios na vida, e aprender com a falha e tentativa. :)
+Objetivo do Jogo The Forbidden Groove é simples.
 
+Saia das catacumbas com vida, não é covardia admitir que você não está preparado para lidar com os desafios a frente.
+Porém, com o tempo você percebe que será obrigado a enfrentar desafios na vida, aprenda com a falha e tentativa. :)
+
+Boa Sorte, Guerreiro!
 
 Como Jogar/Controles:
 WASD para movimentação do Jogador 
