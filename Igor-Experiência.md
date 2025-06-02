@@ -1,0 +1,1 @@
+Pra ajudar no trabalho, eu fiquei encarregado de Criar cenas para as telas de mortes e crias as mensagens cassoando o jogador, além de ficar responsável pelo design do menu e pelo mapa 3, no geral, fiquei bem satisfeito com o resultado e achei que criei algo bem simples pra jogadores novos
